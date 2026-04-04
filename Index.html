@@ -4,8 +4,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rock Paper Scissor Arena</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    
+    <div class="game-container">
+        <h1>Rock Paper Scissors</h1>
+
+        <div class="choices">
+            <button onclick="Play('rock')">🤜</button>
+            <button onclick="Play('paper')">✋</button>
+            <button onclick="Play('scissor')">✂️</button>
+        </div>
+
+        <div class="choices-display">
+            <div class="choice-display">
+                <h3>You</h3>
+                <div id="userChoice">?</div>
+            </div>
+            <div class="choice-display">
+                <h3>h3</h3>
+                <div id="computerChoice"></div> 
+            </div>
+        </div>
+
+        <div class="result" id="result">Choose your move!</div>
+
+        <div class="score-board">
+            <div class="score">Wins: </div>
+        </div>
+    </div>
 </body>
 </html>
+
